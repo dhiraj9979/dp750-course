@@ -1,0 +1,7 @@
+{
+  "job_id": __JOB_ID__,
+  "new_settings": {
+    "timeout_seconds": 1800,
+    "tags": { "deployed_by": "rest-api" }
+  }
+}

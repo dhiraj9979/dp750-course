@@ -1,0 +1,7 @@
+{
+  "job_id": 175035315480600,
+  "new_settings": {
+    "timeout_seconds": 1800,
+    "tags": { "deployed_by": "rest-api" }
+  }
+}
