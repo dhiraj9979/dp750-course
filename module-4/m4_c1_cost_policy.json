@@ -1,0 +1,21 @@
+{
+  "autotermination_minutes": {
+    "type": "range",
+    "maxValue": 30,
+    "defaultValue": 15
+  },
+  "node_type_id": {
+    "type": "allowlist",
+    "values": ["Standard_D4ds_v5"],
+    "defaultValue": "Standard_D4ds_v5"
+  },
+  "num_workers": {
+    "type": "range",
+    "maxValue": 2,
+    "defaultValue": 0
+  },
+  "custom_tags.team": {
+    "type": "fixed",
+    "value": "dp750-course"
+  }
+}
