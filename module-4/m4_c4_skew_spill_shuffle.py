@@ -142,7 +142,7 @@ spark.sparkContext.setJobDescription("3 - Broadcast join (fix B)")
 
 SALT = 16
 
-facts_salted = facts.withColumn("salt", (F.rand(seed=3) * SALT).cast("long"))
+facts_salted = facts.withColumn("salt", F.col("id") % SALT)
 dims_salted = dims.crossJoin(spark.range(SALT).withColumnRenamed("id", "salt"))
 
 spark.sparkContext.setJobDescription("4 - Salted join (fix C)")
